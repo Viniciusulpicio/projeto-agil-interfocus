@@ -26,17 +26,18 @@ Desenvolver um MVP (Produto Mínimo Viável) capaz de:
 ## Estrutura do Projeto
 
 - `db_simulado.ipynb`: Script para geração de dados sintéticos (5.000 registros) com lógica de probabilidade baseada em variáveis reais.
-- <img width="359" height="275" alt="image" src="https://github.com/user-attachments/assets/4b14171f-7851-40ed-a13d-fc95110e2a9f" />
+- <img width="459" height="338" alt="image" src="https://github.com/user-attachments/assets/fd2eacd8-8131-438f-9e02-2c3debbdf443" />
 
 - `analise_df.ipynb`: Análise exploratória de dados (EDA) para validação das hipóteses e entendimento das correlações.
 - `modelo_preditivo.ipynb`: Processo de treinamento, comparação de algoritmos (Random Forest vs Gradient Boosting) e tunagem de hiperparâmetros.
-- <img width="779" height="596" alt="image" src="https://github.com/user-attachments/assets/e3c38750-0fbb-4d2f-92c5-ba25adb2c1c2" />
+- <img width="572" height="284" alt="image" src="https://github.com/user-attachments/assets/10e8417e-32e1-4fc4-b8cc-ad04a66bf8df" />
+- <img width="496" height="338" alt="image" src="https://github.com/user-attachments/assets/7aa16fe1-97a6-46a7-ae6c-7b402d24c1b4" />
 
 - `testes_modelo.ipynb`: Contém o **Simulador de Risco Logístico**, uma interface interativa para testar o modelo com novos cenários.
-- <img width="675" height="342" alt="image" src="https://github.com/user-attachments/assets/a1ffef0d-77f2-4cf8-a433-676474375d83" />
+- <img width="254" height="158" alt="image" src="https://github.com/user-attachments/assets/8dfb9153-2afd-417b-8ead-d8a5ae25e2d0" />
 
 - `base_treinamento_logistica.csv`: Dataset gerado e utilizado para o treinamento.
-- <img width="895" height="390" alt="image" src="https://github.com/user-attachments/assets/d65d794f-edf9-4f38-b818-75e56db28bf9" />
+- <img width="532" height="290" alt="image" src="https://github.com/user-attachments/assets/152ce72a-a514-4d0f-b1da-0c232e6f8f07" />
 
 - `modelo_visitas_final.joblib`: O modelo treinado e pronto para produção.
 
